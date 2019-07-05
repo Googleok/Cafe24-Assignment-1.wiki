@@ -1,3 +1,3 @@
 # Cafe24-Assignment-1 🚴‍♂️
-## [1] [Usecase]https://github.com/Googleok/Cafe24-Assignment-1/wiki/%5B1%5D-Usecase
+## [1] [Usecase](https://github.com/Googleok/Cafe24-Assignment-1/wiki/%5B1%5D-Usecase)
 ## [4] [DB Encryption](https://github.com/Googleok/Cafe24-Assignment-1/wiki/%5B4%5D-DB-Encryption)
